@@ -1,0 +1,13 @@
+# Compiled binary
+/gotodo
+/gotodo.exe
+
+# Local task data
+/tasks.json
+/tasks.backup.json
+
+# macOS system files
+.DS_Store
+
+# IDE settings
+.vscode/
