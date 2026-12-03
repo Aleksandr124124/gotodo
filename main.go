@@ -328,7 +328,11 @@ func main() {
 		fmt.Print("Вы действительно хотите удалить все задачи? (yes/no): ")
 
 		var answer string
-		fmt.Scanln(&answer)
+		_, err := fmt.Scanln(&answer)
+		if err != nil {
+			fmt.Println("Ошибка ввода:", err)
+			return
+		}
 
 		if answer != "yes" {
 			fmt.Println("Очистка отменена")
