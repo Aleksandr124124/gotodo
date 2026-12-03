@@ -11,3 +11,6 @@
 
 # IDE settings
 .vscode/
+# Test coverage reports
+/coverage.out
+/coverage.html
